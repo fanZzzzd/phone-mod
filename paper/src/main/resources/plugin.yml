@@ -1,0 +1,12 @@
+name: HpMod
+version: '1.0.0'
+main: com.example.hpmodpaper.HpPlugin
+api-version: '1.21'
+commands:
+  pm: { usage: "/pm <nama> <pesan>" }
+  r: { usage: "/r <pesan>" }
+  call: { usage: "/call <nama>" }
+  videocall: { usage: "/videocall <nama>" }
+  jawab: {}
+  tolak: {}
+  tutup: {}
